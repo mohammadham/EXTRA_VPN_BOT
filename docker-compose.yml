@@ -1,0 +1,39 @@
+version: '3.9'
+
+services:
+
+  vpn_hub_bot:
+    build: ./
+    env_file:
+      - .env
+    environment:
+      - ADMIN_TG_ID
+      - CRYPTO_BOT_API
+      - CRYPTOMUS_KEY
+      - CRYPTOMUS_UUID
+      - LAVA_ID_PROJECT
+      - LAVA_TOKEN_SECRET
+      - NAME
+      - TG_TOKEN
+      - YOOKASSA_SECRET_KEY
+      - YOOKASSA_SHOP_ID
+      - YOOMONEY_TOKEN
+      - YOOMONEY_WALLET
+      - LINK_CHANNEL
+      - ID_CHANNEL
+      - NAME_CHANNEL
+    volumes:
+      - ./logs:/app/logs
+      - ./bot/locale:/app/bot/locale
+      - ./bot/img:/app/bot/img
+    restart: unless-stopped
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "20m"
+        max-file: "3"
+
+networks:
+  default:
+    name: 'postgresql-network'
+    external: true

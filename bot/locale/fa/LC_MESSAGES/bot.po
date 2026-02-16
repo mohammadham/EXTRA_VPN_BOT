@@ -1,0 +1,1431 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-03-10 16:40+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "error_check_follow"
+msgstr "ربات نمی‌تواند عضویت در کانال انتخاب شده را بررسی کند!\nربات را به ادمین‌های کانال اضافه کنید"
+
+msgid "no_follow"
+msgstr "🌐 برای دسترسی به محتوا، لطفاً در کانال اطلاع‌رسانی ما عضو شوید\nدریافت اطلاعات کامل مهم است!"
+
+msgid "no_follow_button"
+msgstr "🔍 بررسی عضویت شما ✅"
+
+msgid "no_follow_bad_check"
+msgstr "❌ شما در کانال عضو نیستید. لطفاً عضویت خود را بررسی کرده و دوباره تلاش کنید."
+
+msgid "hello_message"
+msgstr "<b>🛡️ از انتخاب شما متشکریم! ما امنیت شما را تضمین می‌کنیم! 🛡️</b>\n\n✦ <b>پشتیبانی از تمام پلتفرم‌ها:</b> اندروید، ویندوز، macOS، لینوکس، iOS\n\n✦ <b>🔥 به ما بپیوندید</b> و از <b>ناشناسی</b> و امنیت بدون افت سرعت لذت ببرید!\n\n✦ <b>دسترسی فوری به هر سایت و سرویسی —</b> بدون محدودیت و فیلتر، هر جا که باشید!\n\n✦ <b>🔒 فعالیت شما تحت حفاظت قابل اعتماد است —</b> هیچ‌کس جز شما نمی‌داند آنلاین چه می‌کنید!\n\n✦ <b>🛡️ داده‌های شما در بالاترین سطح محافظت می‌شود — فقط شما به آن دسترسی دارید، برخلاف سرویس‌های VPN رایگان.\n\n✦ <b>∞ بدون محدودیت در استفاده از ترافیک — </b> آزادی کامل در اینترنت!\n\n✦ <b>راه‌اندازی و اتصال آسان —</b> سرویس ما بصری است و بلافاصله پس از نصب آماده استفاده است."
+
+msgid "trial_message"
+msgstr "🚀 VPN ما را به صورت رایگان بشناسید!\n🎉 ما یک ماه اشتراک رایگان در اختیار شما قرار می‌دهیم تا بتوانید تمام مزایای آن را ارزیابی کنید. 🌐🔑"
+
+msgid "not_trial_message"
+msgstr "🌚 شما قبلاً از دوره آزمایشی استفاده کرده‌اید"
+
+msgid "about_message"
+msgstr "<b>{name_bot} - یک سرویس VPN نوآورانه که راه‌حل مدرنی برای دسترسی امن و ناشناس به اینترنت ارائه می‌دهد.</b>\n\nمزایای کلیدی سرویس ما:\n\n🌐 <b>سرعت بالا</b>: به لطف فناوری‌های پیشرفته و پروتکل‌های پایدار، می‌توانید از اینترنت بدون هیچ افت سرعتی لذت ببرید.\n\n🔒 <b>امنیت کامل</b>: ما لاگ‌ها یا داده‌های محرمانه جمع‌آوری نمی‌کنیم، ناشناسی و حریم خصوصی کامل شما را آنلاین تضمین می‌کنیم.\n\n📱 <b>پشتیبانی چندپلتفرمی</b>: پشتیبانی از تمام پلتفرم‌های محبوب به شما اجازه می‌دهد از سرویس ما روی هر دستگاهی استفاده کنید.\n\n📈 <b>بدون محدودیت</b>: از اینترنت بدون محدودیت ترافیک و سرعت لذت ببرید.\n\nبا انتخاب {name_bot}، حفاظت قابل اعتماد و عملکرد بالا را دریافت می‌کنید که آزادی و امنیت شما را در اینترنت تضمین می‌کند."
+
+msgid "choosing_connect_type"
+msgstr "پروتکل VPN را انتخاب کنید 🔌"
+
+msgid "choosing_connect_location"
+msgstr "🌐 مکان اتصال را انتخاب کنید 👇"
+
+msgid "how_to_connect"
+msgstr "⇩ کلید اتصال شما 🔑 {name_vpn}\n```\n{config}\n```"
+
+msgid "how_to_connect_wg"
+msgstr "⬆️ کلید اتصال شما 🔑 {name_vpn}"
+
+msgid "success_pay_message"
+msgstr "<b>✅ پرداخت با موفقیت انجام شد!</b>\n🎉 اشتراک شما تمدید شد، از اینکه با ما ماندید متشکریم! 😊"
+
+msgid "ended_sub_message"
+msgstr "🚨 اشتراک یکی از کلیدهای شما به پایان رسید! اگر می‌خواهید به استفاده از خدمات ما ادامه دهید، لطفاً اشتراک خود را تمدید کنید. 😊"
+
+msgid "alert_to_renew_sub"
+msgstr "🔔 توجه!\nیکی از کلیدهای شما ظرف ۲۴ ساعت منقضی می‌شود. برای تمدید اشتراک، روی دکمه زیر کلیک کنید و کلید مورد نظر را انتخاب کنید. ⏳👇"
+
+msgid "donated_days"
+msgstr "🎉 تبریک\nمدیر روزهای اشتراک رایگان برای شما اضافه کرد 😁😁"
+
+msgid "instruction_iphone_vless"
+msgstr "https://telegra.ph/Instrukciya-po-podklyucheniyu-VPN-Vless-i-ShadowSocks-dlya-IPhone-08-25 "
+
+msgid "instruction_android_vless"
+msgstr "https://telegra.ph/Instrukciya-po-podklyucheniyu-VPN-Vless-dlya-Android-11-18 "
+
+msgid "instruction_windows_vless"
+msgstr "https://telegra.ph/Instrukciya-po-podklyucheniyu-VPN-Vless-i-ShadowSocks-dlya-PK-08-25 "
+
+msgid "instruction_iphone_outline"
+msgstr "https://telegra.ph/Instrukciya-po-ustanovke-Outline-na-IPhone-08-25 "
+
+msgid "instruction_android_outline"
+msgstr "https://telegra.ph/Instrukciya-po-ustanovke-Outline-na-Android-08-25 "
+
+msgid "instruction_windows_outline"
+msgstr "https://telegra.ph/Instrukciya-na-ustanovku-Outline-Windows-08-25 "
+
+msgid "instruction_iphone_wg"
+msgstr "https://telegra.ph/Instrukciya-po-ustanovke-Outline-na-IPhone-08-25 "
+
+msgid "instruction_android_wg"
+msgstr "https://telegra.ph/Instrukciya-po-ustanovke-Outline-na-Android-08-25 "
+
+msgid "instruction_windows_wg"
+msgstr "https://telegra.ph/Instrukciya-na-ustanovku-Outline-Windows-08-25 "
+
+msgid "referral_error"
+msgstr "شما نمی‌توانید خودتان را دعوت کنید ❌"
+
+msgid "referral_new_user"
+msgstr "از دعوت دوستتان متشکریم 😊😘\nبه عنوان قدردانی، {day} روز دسترسی رایگان VPN به شما می‌دهیم 🫡\nانتخاب کنید کدام کلید را می‌خواهید زمان به آن اضافه کنید"
+
+msgid "referral_new_user_zero"
+msgstr "از دعوت دوستتان متشکریم، او به زیرمجموعه شما تبدیل شد 😊😘"
+
+msgid "referral_new_user_success"
+msgstr "زمان اضافه شد ✅"
+
+msgid "referral_promo_code"
+msgstr "🎁 یک کد تخفیف ویژه وارد کنید!"
+
+msgid "referral_promo_code_none"
+msgstr "کد تخفیف یافت نشد 😥"
+
+msgid "referral_system_message"
+msgstr "با کلیک روی لینک معرفی شما، مشتری به زیرمجموعه شما تبدیل می‌شود"
+
+msgid "referral_system_success"
+msgstr "درخواست برداشت وجه ایجاد شد، منتظر واریز وجه باشید 👍"
+
+msgid "main_message"
+msgstr "🚀 به‌روزرسانی ربات!"
+
+msgid "not_server"
+msgstr "در حال حاضر سرور در دسترس نیست 😞\nلطفاً بعداً دوباره تلاش کنید"
+
+msgid "server_not_connected"
+msgstr "سرور پاسخ نمی‌دهد 😞 لطفاً بعداً دوباره تلاش کنید"
+
+msgid "error_send_admin"
+msgstr "خطایی رخ داد، لطفاً با مدیر تماس بگیرید"
+
+msgid "error_add_server_client"
+msgstr "افزودن سرور به مشتری ناموفق بود"
+
+msgid "config_user"
+msgstr "⇧ کلید اتصال را دریافت کنید 🔑 {name_vpn}"
+
+msgid "inform_subscription"
+msgstr "🗓 اطلاعات اشتراک 🗓"
+
+msgid "balance_message"
+msgstr "موجودی 🤑"
+
+msgid "method_replenishment"
+msgstr "👇 روش شارژ:"
+
+msgid "method_replenishment_promo"
+msgstr "شما یک کد تخفیف {percent}% اضافه کردید\n👇 روش شارژ:"
+
+msgid "choosing_month_sub"
+msgstr "⇩ طرح را انتخاب کنید ⇩"
+
+msgid "success_payment_exist_admin"
+msgstr "🎉 کاربر {full_name}({user_id}) اشتراک {count_m} ماهه خریداری کرد 📆"
+
+msgid "success_payment_exist"
+msgstr "🎉 شما با <b>موفقیت</b> {month_count} ماه را پرداخت کردید."
+
+msgid "choosing_amount_menu"
+msgstr "مبلغ شارژ را انتخاب کنید"
+
+msgid "input_email_check"
+msgstr "ایمیل خود را وارد کنید✉️ تا رسید را برای شما ارسال کنیم"
+
+msgid "think_email_check"
+msgstr "متشکریم! رسید را به ایمیل ارائه شده ارسال خواهیم کرد"
+
+msgid "error_email_input"
+msgstr "ایمیل به اشتباه وارد شده، لطفاً دوباره تلاش کنید"
+
+msgid "your_referral_link"
+msgstr "لینک معرفی شما: \n {link_ref}\n "
+
+msgid "affiliate_reff_text"
+msgstr "برای هر زیرمجموعه <b>{referral_percent}% از مبلغ شارژ</b> را دریافت می‌کنید\nحداقل مبلغ برداشت: <b>{minimum_amount}</b> ₽\n\n---- 🫂 زیرمجموعه‌های شما → <i>{count_referral_user}</i>\n\n---- 💰 موجودی قابل برداشت [<b> {balance}₽</b> ]"
+
+msgid "affiliate_reff_text_new"
+msgstr "اگر امکان جذب مشتری دارید، فرصت عالی برای <b>کسب درآمد</b> به شما پیشنهاد می‌دهیم:\n\n➤ وقتی کاربر روی لینک معرفی شما کلیک می‌کند، به <b>زیرمجموعه</b> شما تبدیل می‌شود. 👥\n\n➤ برای هر زیرمجموعه، {percent}% از مبلغ خرید را دریافت می‌کنید. 💰\n- - - - - - - - - - - - - - - - - - - - - - - - - - - - - -\n\nلینک معرفی شما:\n<b>{ref_link}</b>\n\n👥 تعداد زیرمجموعه‌های شما: {count_referral_user} نفر\n\n💸 موجودی قابل برداشت: {balance} روبل"
+
+msgid "input_promo_user"
+msgstr "کد تخفیف را وارد کنید 👇👇👇"
+
+msgid "input_amount_withdrawal_min"
+msgstr "مبلغ برداشت را وارد کنید، حداقل {minimum_amount}"
+
+msgid "error_incorrect"
+msgstr "ورودی نادرست، لطفاً دوباره تلاش کنید"
+
+msgid "where_transfer_funds"
+msgstr "مقصد انتقال وجه را وارد کنید\nبرای مثال: Sberbank 89777777777"
+
+msgid "how_i_contact_you"
+msgstr "چطور با شما تماس بگیریم؟\nایمیل ✉️، شماره تلفن 📱، لینک شبکه اجتماعی 🖥"
+
+msgid "withdrawal_funds_has_been"
+msgstr "درخواست برداشت وجه به مبلغ {amount} ₽ ثبت شد"
+
+msgid "error_withdrawal_funds_not_balance"
+msgstr "شما موجودی کافی برای برداشت مبلغ مشخص شده را ندارید"
+
+msgid "promo_success_user"
+msgstr "تبریک! 😄 شما یک کد تخفیف دریافت کردید که <b>{percent}%</b> تخفیف می‌دهد"
+
+msgid "uses_promo_user"
+msgstr "شما قبلاً از این کد تخفیف استفاده کرده‌اید 😉"
+
+msgid "input_message_user_admin"
+msgstr "📥 پیامی بگذارید، ما با کمال میل به شما پاسخ خواهیم داد!"
+
+msgid "message_user_admin"
+msgstr "کاربر {fullname} ( {username} | {telegram_id} ) پیامی برای شما ارسال کرده است \n "
+
+msgid "message_user_admin_success"
+msgstr "مدیر پیام شما را دریافت کرد 👌"
+
+msgid "error_message_user_admin_success"
+msgstr "مدیر نتوانست پیام شما را دریافت کند 😿"
+
+msgid "type_vpn_outline"
+msgstr "Outline 🪐"
+
+msgid "type_vpn_vless"
+msgstr "Vless 🐊"
+
+msgid "type_vpn_shadowsocks"
+msgstr "ShadowSocks 🦈"
+
+msgid "type_vpn_none"
+msgstr "هیچ سروری در ربات وجود ندارد، لطفاً بعداً وارد شوید"
+
+msgid "error_month_count"
+msgstr "پیام پرداخت منقضی شده، لطفاً دوباره شروع کنید"
+
+msgid "no_connect_key_message"
+msgstr "متصل نیست ⚠️"
+
+#Admin Handlers
+
+msgid "message_text_user"
+msgstr "کاربر"
+
+msgid "message_text_user_input_promo"
+msgstr "یک کد تخفیف وارد کرد"
+
+msgid "groups_counts_zero"
+msgstr "🔸 شما هیچ گروهی ندارید 🔸"
+
+msgid "group_input_name"
+msgstr "نام گروه را وارد کنید 🖊"
+
+msgid "group_name_not_found"
+msgstr "گروهی با نام {name} یافت نشد\nلطفاً دوباره وارد کنید"
+
+msgid "groups_max_count"
+msgstr "حداکثر تعداد گروه‌ها {count}"
+
+msgid "input_number_group_s"
+msgstr "شماره گروهی را که می‌خواهید سرور به آن اضافه شود وارد کنید\nاگر می‌خواهید سرور بدون گروه بماند، 0 را وارد کنید\n\n گروه‌های شما:\n "
+
+msgid "error_input_number_group_s"
+msgstr "گروه با شماره {group_id} یافت نشد، دوباره وارد کنید"
+
+msgid "error_name_static_space"
+msgstr "نام نمی‌تواند شامل فاصله باشد"
+
+msgid "error_name_static_lower"
+msgstr "نام شامل حروف بزرگ است، لطفاً آن‌ها را به حروف کوچک تبدیل کنید"
+
+msgid "error_name_static_len"
+msgstr "نام نمی‌تواند بیشتر از ۳۰ کاراکتر باشد"
+
+msgid "error_name_static_email"
+msgstr "نام شامل کاراکترهای نامعتبر است، لطفاً فقط از حروف کوچک انگلیسی، اعداد و @._- استفاده کنید"
+
+msgid "admin_user_manager_m"
+msgstr "مدیریت کاربران 📝"
+
+msgid "list_of_all_users_file"
+msgstr "لیست تمام کاربران"
+
+msgid "user_fullname"
+msgstr "نام"
+
+msgid "user_username"
+msgstr "نام کاربری"
+
+msgid "user_tgid"
+msgstr "شناسه"
+
+msgid "user_lang_tg"
+msgstr "زبان در TG"
+
+msgid "user_balance"
+msgstr "موجودی"
+
+msgid "user_referral_balance"
+msgstr "موجودی معرفی"
+
+msgid "user_group"
+msgstr "گروه"
+
+msgid "user_key"
+msgstr "کلید"
+
+msgid "user_server"
+msgstr "سرور"
+
+msgid "payment_system"
+msgstr "سیستم پرداخت"
+
+msgid "payment_amount"
+msgstr "مبلغ"
+
+msgid "payment_date"
+msgstr "تاریخ"
+
+msgid "error_list_of_all_users_file"
+msgstr "خطا در لیست کردن تمام کاربران"
+
+msgid "none_list_of_sub_users_file"
+msgstr "شما هیچ کاربری با اشتراک ندارید 😥"
+
+msgid "list_of_sub_users_file"
+msgstr "لیست کاربران با اشتراک فعال"
+
+msgid "error_list_of_sub_users_file"
+msgstr "خطا در لیست کردن کاربران با اشتراک"
+
+msgid "list_of_payments_file"
+msgstr "لیست پرداخت‌ها"
+
+msgid "none_list_of_payments_file"
+msgstr "هیچ پرداختی در کیف پول‌های شما وجود ندارد 😥"
+
+msgid "error_list_of_payments_file"
+msgstr "خطا در لیست کردن کاربران با اشتراک"
+
+msgid "write_payments_file_str"
+msgstr "{count}) کاربر: {user}({user_id}) - سیستم پرداخت: {payment_system} - مبلغ: ({amount} روبل.) | تاریخ: {date}\n "
+
+msgid "input_telegram_id_user_m"
+msgstr "شناسه تلگرام کاربر را وارد کنید:"
+
+msgid "card_client_admin_m"
+msgstr "👤 مشتری: {fullname}\n🔗 لینک: {username}\n🆔: {telegram_id} \n🏳️ زبان TG: {lang_code} \n💎 موجودی معرفی: {referral_balance} ₽\n🔑 کلیدها: {keys} عدد.\n👨‍👩‍👦‍👦گروه: {group}\n "
+
+msgid "card_client_admin_m_sub"
+msgstr "📆 اشتراک{subscription}"
+
+msgid "card_client_admin_m_none_sub"
+msgstr "📆 بدون اشتراک ❌"
+
+msgid "card_client_admin_m_client_none"
+msgstr "کاربر یافت نشد 😥"
+
+msgid "input_count_day_add_time_m"
+msgstr "تعداد روزهایی که می‌خواهید به کاربر اضافه کنید را وارد کنید"
+
+msgid "keys_users_edit_admin"
+msgstr "کلیدهای کاربر 🙎🏼 {full_name}-{telegram_id}"
+
+msgid "input_balance_add_user_m"
+msgstr "موجودی جدید برای کاربر را وارد کنید 🖋"
+
+msgid "input_balance_limit_m"
+msgstr "حداقل ۰، حداکثر ۱۰۰۰۰۰۰، لطفاً دوباره وارد کنید"
+
+msgid "incorrect_input_edit_balance"
+msgstr "ورودی نادرست، لطفاً دوباره تلاش کنید"
+
+msgid "input_balance_success_m"
+msgstr "موجودی کاربر به‌روزرسانی شد ✅"
+
+msgid "user_message_input_balance_admin_m"
+msgstr "👋 مدیر موجودی شما را به‌روزرسانی کرد 💵،\n اکنون <b>{balance}</b> ₽ است\n می‌توانید برای جزئیات بیشتر پیام دهید ✉️ 😁"
+
+msgid "message_user_block_bot"
+msgstr "❌ خطای ارسال، احتمالاً کاربر ربات را بلاک کرده است 🤖"
+
+msgid "error_write_bd_new_balance"
+msgstr "نوشتن موجودی جدید در پایگاه داده ناموفق بود"
+
+msgid "back_you_back"
+msgstr "شما برگشتید"
+
+msgid "limit_count_day_sub_m"
+msgstr "حداکثر ۲۰۰۰ روز 😉"
+
+msgid "incorrect_input_count_day_sub"
+msgstr "ورودی نادرست، انتظار عدد صحیح، لطفاً دوباره تلاش کنید"
+
+msgid "input_count_day_sub_success"
+msgstr "تعداد روزهای مشخص شده به کاربر {username} داده شد"
+
+msgid "error_not_found"
+msgstr "‼️ خطا! مشکلی پیش آمد ‼️"
+
+msgid "error_input_count_day_sub_success"
+msgstr "کاربر اطلاعیه روزهای اضافه شده را دریافت نکرد، احتمالاً ربات را بلاک کرده است"
+
+msgid "user_delete_time_m"
+msgstr "زمان برای کاربر {username} بازنشانی شد"
+
+msgid "error_user_delete_time_m"
+msgstr "کاربر اطلاعیه پایان اشتراک را دریافت نکرد، احتمالاً ربات را بلاک کرده است"
+
+msgid "select_menu_item"
+msgstr "گزینه منو را انتخاب کنید:"
+
+msgid "choose_location"
+msgstr "انتخاب کنید در کدام مکان می‌خواهید کاربر ایجاد کنید"
+
+msgid "choose_vds"
+msgstr "سرور را انتخاب کنید"
+
+msgid "choose_protocol"
+msgstr "پروتکل را انتخاب کنید"
+
+msgid "static_input_name_user"
+msgstr "نام کاربری را وارد کنید، لازم نیست از تلگرام بگیرید، می‌توانید هر چیزی بنویسید"
+
+msgid "server_not_found"
+msgstr "سرور یافت نشد، لطفاً دوباره تلاش کنید"
+
+msgid "server_input_number_group_error"
+msgstr "شما عدد را وارد نکردید ❗️\nدوباره وارد کنید"
+
+msgid "incorrect_name_user"
+msgstr "نام خیلی طولانی است!\nاز ایموجی استفاده نکنید"
+
+msgid "error_connect_serer"
+msgstr "خطایی در اتصال به سرور رخ داد"
+
+msgid "error_write_bd_key_create"
+msgstr "خطا در نوشتن در پایگاه داده، نام کاربری باید یکتا باشد"
+
+msgid "static_user_create_success"
+msgstr "کاربر <b>{name}</b> روی سرور ایجاد شد ✅"
+
+msgid "none_list_static_user"
+msgstr "شما هیچ کاربر ثابتی ندارید"
+
+msgid "error_get_static_user"
+msgstr "خطا در پرس‌وجوی پایگاه داده"
+
+msgid "list_static_user"
+msgstr "لیست کاربران ثابت:"
+
+msgid "list_static_user_none_server_delete"
+msgstr "کاربر بدون سرور حذف شد"
+
+msgid "show_user"
+msgstr "کاربر: "
+
+msgid "show_key"
+msgstr "کلید: "
+
+msgid "error_connect_server"
+msgstr "خطا در پرس‌وجوی سرور {name_server}"
+
+msgid "error_delete_static_user_in_server"
+msgstr "حذف کاربر {name} از سرور ناموفق بود"
+
+msgid "error_delete_bd_static_user"
+msgstr "حذف کاربر از پایگاه داده ناموفق بود"
+
+msgid "delete_static_user_success"
+msgstr "کاربر {name} حذف شد! 😁"
+
+msgid "input_message_admin_user"
+msgstr "پیام را وارد کنید 🖊"
+
+msgid "message_from_the_admin"
+msgstr "پیام از طرف مدیر:"
+
+msgid "message_from_success"
+msgstr "پیام ارسال شد 👍"
+
+msgid "bot_control"
+msgstr "🃏 کنترل ربات 🦾"
+
+msgid "servers_control"
+msgstr "مدیریت سرورها 🖥️"
+
+msgid "servers_none"
+msgstr "هیچ سروری یافت نشد 🉐"
+
+msgid "list_all_servers"
+msgstr "لیست تمام سرورها:"
+
+msgid "server_not_connect_admin"
+msgstr "سرور پاسخ نمی‌دهد ‼️"
+
+msgid "space_server_text"
+msgstr "👥 اشغال شده: {space}/{max_space}"
+
+msgid "protocol_server_text"
+msgstr "👥 اشغال شده: {space}"
+
+msgid "server_name_s"
+msgstr "🕋 نام:"
+
+msgid "server_adress_s"
+msgstr "🌐 آدرس:"
+
+msgid "server_password_vds_s"
+msgstr "📝 رمز عبور VDS:"
+
+msgid "server_type_free_vds_s"
+msgstr "🖱نوع سرور: "
+
+msgid "server_type_free"
+msgstr "رایگان ✳️"
+
+msgid "server_type_not_free"
+msgstr "پولی 💰"
+
+msgid "server_group_s"
+msgstr "👨‍👩‍👦‍👦گروه: "
+
+msgid "server_type_vpn_s"
+msgstr "🎭 نوع VPN:"
+
+msgid "server_outline_connect_s"
+msgstr "🗄️ URL و CertSHA256:"
+
+msgid "server_use_s"
+msgstr "در حال استفاده ✅"
+
+msgid "server_not_use_s"
+msgstr "در حال استفاده نیست ⚠️"
+
+msgid "server_type_connect_s"
+msgstr "روش اتصال:"
+
+msgid "server_panel_control_s"
+msgstr "پنل کنترل:"
+
+msgid "server_id_connect_s"
+msgstr "🆔 اتصال:"
+
+msgid "server_login_s"
+msgstr "👤 نام کاربری:"
+
+msgid "server_password_s"
+msgstr "🔐 رمز عبور:"
+
+msgid "server_use_active"
+msgstr "سرور {name_server} اکنون در حال استفاده است ✅"
+
+msgid "server_not_use_active"
+msgstr "سرور {name_server} دیگر در حال استفاده نیست ❗️"
+
+msgid "not_found_key"
+msgstr "کلید ناشناخته: {unknown_client}\n "
+
+msgid "key_delete_server"
+msgstr "کلیدهای کاربر در پروتکل {name} حذف شدند"
+
+msgid "error_get_users_bd_text"
+msgstr "خطا در دریافت کاربران از پایگاه داده ⛔️"
+
+msgid "file_list_users_server"
+msgstr "فایل با کاربران پروتکل {name}"
+
+msgid "error_file_list_users_server"
+msgstr "خطا در لیست کردن کاربران پروتکل"
+
+msgid "error_delete_all_users_server"
+msgstr "حذف تمام مشتریان از پروتکل ناموفق بود"
+
+msgid "input_name_server_admin"
+msgstr "نام سرور را وارد کنید:"
+
+msgid "who_should_i_send"
+msgstr "پیام را به چه کسی ارسال کنم؟"
+
+msgid "error_update"
+msgstr "به‌روزرسانی رابط کاربری مشتری ناموفق بود ‼️"
+
+msgid "input_message_or_image"
+msgstr "پیامی بنویسید یا تصویری پیوست کنید که کاربران ببینند"
+
+msgid "result_mailing_text"
+msgstr "پیام ارسال شد 💌\nکل ارسال شده: {all_count}\nدریافت شده: {suc_count}\nتحویل داده نشده: {count_not_suc}"
+
+msgid "error_mailing_text"
+msgstr "خطایی در هنگام ارسال رخ داد، لطفاً دوباره تلاش کنید"
+
+msgid "bot_update_success"
+msgstr "رابط کاربری برای تمام کاربران به‌روزرسانی شد ✅"
+
+msgid "control_promo_text"
+msgstr "مدیریت کد تخفیف 💻"
+
+msgid "who_width_text"
+msgstr "کدام درخواست‌های برداشت را نیاز دارید؟"
+
+msgid "not_withdrawal"
+msgstr "هیچ درخواست برداشتی وجود ندارد"
+
+msgid "withdrawal_number_s"
+msgstr "📎 درخواست شماره"
+
+msgid "withdrawal_amount_s"
+msgstr "💴 مبلغ:"
+
+msgid "withdrawal_info_s"
+msgstr "💾 اطلاعات پرداخت:"
+
+msgid "withdrawal_user_connect_s"
+msgstr "📞 روش تماس:"
+
+msgid "withdrawal_telegram_id_s"
+msgstr "🆔 شناسه کاربر:"
+
+msgid "withdrawal_condition_s"
+msgstr "🌓 وضعیت:"
+
+msgid "withdrawal_success"
+msgstr "پرداخت شده ✅"
+
+msgid "withdrawal_payment_expected"
+msgstr "در انتظار پرداخت ♻️"
+
+msgid "file_server_user_none"
+msgstr "هیچ کاربری در این پروتکل وجود ندارد"
+
+msgid "create_new_promo_text"
+msgstr "ایجاد کد تخفیف جدید:"
+
+msgid "input_text_promo_message"
+msgstr "متن کد تخفیف جدید را وارد کنید، فقط از حروف و اعداد استفاده کنید"
+
+msgid "input_percent_message"
+msgstr "درصد تخفیف کد تخفیف را وارد کنید"
+
+msgid "input_count_use_message"
+msgstr "تعداد کل استفاده از کد تخفیف را وارد کنید"
+
+msgid "error_input_amount_add_balance"
+msgstr "فقط اعداد صحیح می‌توانند وارد شوند"
+
+msgid "error_input_percent"
+msgstr "درصد باید از ۱ تا ۱۰۰ باشد"
+
+msgid "new_promo_success"
+msgstr "کد تخفیف با موفقیت ذخیره شد"
+
+msgid "error_new_promo_text"
+msgstr "خطایی در هنگام ذخیره کد تخفیف رخ داد‼️\nکدهای تخفیف باید <b>یکتا</b> باشند"
+
+msgid "promo_not_list"
+msgstr "شما هیچ کد تخفیفی ندارید 📭"
+
+msgid "promo_list_all"
+msgstr "تمام کدهای تخفیف"
+
+msgid "promo_delete_text"
+msgstr "کد تخفیف حذف شد ✅"
+
+msgid "message_new_user"
+msgstr "کاربر جدیدی وارد ربات شده است"
+
+msgid "error_promo_delete_text"
+msgstr "خطا در حذف کد تخفیف ‼️"
+
+msgid "application_paid"
+msgstr "درخواست پرداخت شد👌"
+
+msgid "application_error_save"
+msgstr "خطایی در هنگام ذخیره رخ داد ‼️"
+
+msgid "application_success_text"
+msgstr "✅ پرداخت شده ✅"
+
+msgid "server_name_error"
+msgstr "نام خیلی طولانی است!\nنام دیگری وارد کنید"
+
+msgid "server_input_ip_text"
+msgstr "آدرس پنل را <b>بدون http یا https</b> وارد کنید\nمثال:\n<code>125.146.138.241:2222\n125.146.138.241:2222/path\ndomain.ru/path</code>"
+
+msgid "server_input_ip_adres"
+msgstr "آدرس پنل را وارد کنید\nمثال: http://125.146.138.241:2222 "
+
+msgid "server_input_password_text"
+msgstr "رمز عبور VDS را وارد کنید"
+
+msgid "server_input_type_server_text"
+msgstr "نوع سرور را انتخاب کنید"
+
+msgid "server_input_type_vpn_text"
+msgstr "نوع VPN را انتخاب کنید"
+
+msgid "server_input_url_cert_text"
+msgstr "URL و CertSHA سرور را وارد کنید.\nمثال: <b>{\"apiUrl\":\"https://xxxx\",\"certSha256\":\"xxxx\"}</b>"
+
+msgid "server_input_choosing_type_connect_text"
+msgstr "نوع اتصال را انتخاب کنید"
+
+msgid "server_error_choosing_type_connect_text"
+msgstr "نوع اتصال ناشناخته"
+
+msgid "server_choosing_panel_control"
+msgstr "پنل کنترل خود را انتخاب کنید"
+
+msgid "server_input_id_connect_text"
+msgstr "شناسه اتصال روی پنل را وارد کنید"
+
+msgid "server_input_login_text"
+msgstr "نام کاربری را وارد کنید"
+
+msgid "server_input_password_panel_text"
+msgstr "رمز عبور پنل را وارد کنید"
+
+msgid "server_error_connect"
+msgstr "📛خطا!📛\nشما داده‌ها را اشتباه وارد کردید\nیا سرور پاسخ نمی‌دهد"
+
+msgid "server_error_write_db_name"
+msgstr "📛خطا!📛\nنوشتن در پایگاه داده ناموفق بود ❗"
+
+msgid "server_add_success"
+msgstr "<b>پروتکل با موفقیت اضافه شد!</b> ✅"
+
+msgid "server_error_name_not_found"
+msgstr "پروتکلی با این نام یافت نشد 🖥🚫"
+
+msgid "server_error_delete"
+msgstr "📛خطا!📛\nحذف پروتکل ناموفق بود❗"
+
+msgid "server_delete_success"
+msgstr "پروتکل با موفقیت حذف شد 👌"
+
+msgid "payment_autopay_text"
+msgstr "🎉 <b>خرید خودکار VPN فعال شد:</b> شما پرداخت کردید برای "
+
+msgid "loop_autopay"
+msgstr "{text}{mount_count} ماه اشتراک"
+
+msgid "loop_autopay_error"
+msgstr "خطا در تمدید خودکار یا خرید خودکار اشتراک برای مشتری با شناسه {telegram_id}"
+
+msgid "payment_success"
+msgstr "<b>پرداخت پذیرفته شد ✅️</b>\nیک کلید 🔑 برای <b>{total_month} ماه</b> اشتراک به شما داده شد"
+
+msgid "payment_success_extend"
+msgstr "<b>پرداخت پذیرفته شد ✅️</b>\nکلید اشتراک 🔑 برای <b>{total_month} ماه</b> تمدید شد"
+
+msgid "payment_success_switch"
+msgstr "<b>پرداخت پذیرفته شد ✅️</b>\nاکنون می‌توانید مکان کلید را تغییر دهید 👍"
+
+msgid "donate_successful"
+msgstr "از حمایت شما متشکریم ❤❤❤❤❤"
+
+msgid "reff_add_balance"
+msgstr "کاربری که معرفی کردید موجودی خود را شارژ کرد!\n شما دریافت می‌کنید -> <b>{referral_balance} ₽</b> به موجودی معرفی خود اضافه شد 🎉🎉"
+
+msgid "description_payment"
+msgstr "پرداخت اشتراک"
+
+msgid "payment_button"
+msgstr "پرداخت"
+
+msgid "payment_balance_text"
+msgstr "پرداخت به مبلغ <b>{price} ₽</b>"
+
+msgid "payment_balance_text2"
+msgstr "پرداخت به مبلغ {price} روبل."
+
+msgid "inform_language"
+msgstr "<b>Ꮪᴇlᴇᴄᴛᴇd lᴀnguᴀgᴇ:</b>\n🇬🇧 Ꭼnglish"
+
+msgid "select_language"
+msgstr "زبان را انتخاب کنید"
+
+msgid "help_message"
+msgstr "چطور می‌توانیم به شما کمک کنیم؟"
+
+msgid "help_message_connect_protocol"
+msgstr "ℹ️پروتکل را انتخاب کنید 👇"
+
+msgid "donate_message"
+msgstr "💡 می‌توانید با ارسال وجه در اینجا ⇩ به توسعه پروژه کمک کرده و از ما حمایت کنید"
+
+msgid "donate_list_users"
+msgstr "افرادی که از پروژه حمایت کردند:\n\n{users}"
+
+msgid "user_key_list_new_key"
+msgstr "🆕 ایجاد کلید جدید"
+
+msgid "user_key_list_message_connect"
+msgstr "کلیدهای شما 🔑\n⇩ برای دریافت یا تغییر کلیک کنید ⇩"
+
+msgid "user_key_get"
+msgstr"دریافت 🔑"
+
+msgid "user_key_extend"
+msgstr"تمدید ⏳"
+
+msgid "user_key_edit"
+msgstr"تغییر 🌎"
+
+msgid "day_small"
+msgstr "{day} روز"
+
+msgid "hours_small"
+msgstr "{hours} ساعت"
+
+msgid "user_key_list"
+msgstr"🔑 کلید شماره {count_key} ({count_day}) {name} ({type_vpn_key})"
+
+msgid "user_key_list_admin"
+msgstr "🔑 کلید شناسه:{count_key} ({count_day} روز {hours} ساعت) {name} ({type_vpn_key}) - {count_switch} تغییر"
+
+msgid "user_key_list_no_server"
+msgstr "کلید را به سرور متصل کنید تا بتوانید آن را ویرایش کنید 😁"
+
+msgid "user_key_edit_pay"
+msgstr "کلید هیچ تغییر رایگان باقی نمانده است،\nهر تغییر {price_switch} ₽ هزینه دارد"
+
+msgid "server_edit_switch_key"
+msgstr " نوع تغییر در مکان تغییر کرده است ✅"
+
+msgid "donate_input_price_text"
+msgstr "مبلغ را وارد کنید..."
+
+msgid "donate_input_price_text_not_num"
+msgstr "لطفاً فقط اعداد صحیح وارد کنید\nدوباره تلاش کنید"
+
+msgid "donate_input_price_text_limit"
+msgstr "مبلغ می‌تواند از ۵۰ ₽ تا ۲۰۰۰۰ ₽ باشد"
+
+msgid "want_use_promocode"
+msgstr "آیا می‌خواهید از کد تخفیف استفاده کنید؟"
+
+msgid "edit_key_input_key_id"
+msgstr "شناسه کلید کاربر را وارد کنید"
+
+msgid "edit_key_input_key_id_error_number"
+msgstr "اعداد صحیح وارد کنید"
+
+msgid "edit_key_input_key_id_error_not_found"
+msgstr "کلید یافت نشد 😢"
+
+msgid "edit_key_new_key"
+msgstr "تعداد روزهای اشتراک کلید را وارد کنید"
+
+msgid "edit_key_new_key_success"
+msgstr "کلید ایجاد شد ✅"
+
+msgid "edit_key_new_key_success_message"
+msgstr "مدیر کلید 😁 را به شما اضافه کرد، روی اتصال 🔌 کلیک کنید تا سروری برای آن انتخاب کنید."
+
+msgid "edit_key_new_key_success_error"
+msgstr "کاربر نتوانست اطلاعیه را دریافت کند، احتمالاً ربات را بلاک کرده است"
+
+msgid "edit_key_new_key_error_limit"
+msgstr "می‌توانید کلیدی با زمان ۱ تا ۵۰۰ روز ایجاد کنید"
+
+msgid "edit_key_delete_admin_message"
+msgstr "کلید حذف شد 💢"
+
+msgid "edit_key_delete_admin_message_error_connect"
+msgstr "حذف کلید از سرور ناموفق بود، احتمالاً سرور پاسخ نمی‌دهد"
+
+msgid "edit_key_delete_user_message"
+msgstr "⚠مدیر کلید را برای شما حذف کرد"
+
+msgid "edit_key_input_new_time"
+msgstr "تعداد روزهای این کلید را وارد کنید"
+
+msgid "edit_key_new_time_success_admin"
+msgstr "زمان کلید به‌روزرسانی شد ✅"
+
+msgid "edit_key_new_time_success_user"
+msgstr "مدیر زمان اشتراک کلید شما را تغییر داد 😁"
+
+msgid "edit_key_input_new_server"
+msgstr "شناسه سروری را که می‌خواهید به کلید اختصاص دهید وارد کنید\nسرورهای شما:\n{server_string}"
+
+msgid "edit_key_input_new_server_not_found"
+msgstr "سرور یافت نشد"
+
+msgid "edit_key_input_new_server_success_admin"
+msgstr "🖥 سرور کلید تغییر کرده است ✅"
+
+msgid "edit_key_input_new_server_success_user"
+msgstr "مدیر سرور کلید شما را تغییر داد 😁\n با کلیک روی اتصال🔌 کانفیگ جدید را دریافت کنید"
+
+msgid "edit_key_input_switch"
+msgstr "تعداد تغییرات مکان برای این کلید را وارد کنید"
+
+msgid "edit_key_input_switch_error_limit"
+msgstr "حداکثر ۱۰ هزار تغییر"
+
+msgid "edit_key_input_switch_success_admin"
+msgstr "تعداد تغییرات مکان به‌روزرسانی شد ✅"
+
+msgid "edit_key_input_switch_success_user"
+msgstr "مدیر تعداد تغییرات مکان کلید شما را به‌روزرسانی کرد "
+
+msgid "edit_client_blocked_message"
+msgstr "کاربر از بلاک خارج شد 🔓"
+
+msgid "edit_client_unblocked_message"
+msgstr "کاربر بلاک شد 🔐"
+
+msgid "admin_message_choosing_month"
+msgstr "کاربر @{username} شناسه {user_id} دوره اشتراک {month_count} ماهه را انتخاب کرده است."
+
+msgid "admin_message_payment_success_trial_pay"
+msgstr "کاربر {username} شناسه {user_id} {day} روز را به قیمت {price} روبل پرداخت کرده است."
+
+msgid "admin_message_payment_success"
+msgstr "کاربر {username} شناسه {user_id} {month_count} ماه را به قیمت {price} روبل پرداخت کرده است."
+
+msgid "admin_message_payment_success_donate"
+msgstr "کاربر {username} شناسه {user_id} {price} روبل اهدا کرده است."
+
+msgid "admin_message_payment_success_switch"
+msgstr "کاربر {username} شناسه {user_id} تغییر مکان را به قیمت {price} روبل پرداخت کرده است."
+
+msgid "want_attach_button_mailing"
+msgstr "آیا می‌خواهید دکمه‌ای به پیام پیوست کنید؟"
+
+msgid "not_server_free_vpn"
+msgstr "هنوز هیچ سرور رایگانی نداریم 😓\nبعداً دوباره وارد شوید"
+
+msgid "download"
+msgstr "دانلود 🔄"
+
+msgid "metric_list_message"
+msgstr "معیارهای شما:"
+
+msgid "metric_show"
+msgstr "نام: {name}\nلینک: {link}\n\nآمار:\nتعداد کاربران: {count_users}\nدوره آزمایشی رایگان: {count_trial_users}\nتعداد کاربران پولی: {count_user_payment}\nکل مبلغ پرداخت‌ها: {sum_payment}\n\nتمام پرداخت‌ها:\n{payments_tariff}"
+
+msgid "metric_add_name"
+msgstr "نام معیار را وارد کنید\nبرای مثال YouTube، Instagram"
+
+msgid "metric_remove"
+msgstr "معیار حذف شد"
+
+#Button
+
+msgid "admin_metric_list_btn"
+msgstr "معیارها 📊"
+
+msgid "trial_period_btn"
+msgstr "دوره آزمایشی 📆"
+
+msgid "edit_client_blocked"
+msgstr "بلاک 🔒"
+
+msgid "edit_client_unblocked"
+msgstr "آزاد کردن 🔓"
+
+msgid "key_control_delete_key"
+msgstr "🔥 حذف کلید"
+
+msgid "key_control_edit_time"
+msgstr "🕑 تغییر زمان کلید"
+
+msgid "key_control_edit_server"
+msgstr "🖥 تغییر سرور کلید"
+
+msgid "key_control_update_swith"
+msgstr "🔁 تغییر تعداد تغییرات مکان"
+
+msgid "not_promo_code_menu_btn"
+msgstr "🔸استفاده نکن🔸"
+
+msgid "promo_code_menu_btn"
+msgstr "🎟 {name_promo} - {percent}%"
+
+msgid "donate_input_price"
+msgstr "🖌 مبلغ را وارد کنید"
+
+msgid "donate_list"
+msgstr "😎 حامیان"
+
+msgid "back_type_vpn"
+msgstr "بازگشت ↩️"
+
+msgid "language_btn"
+msgstr "🌍 زبان"
+
+msgid "subscription_btn"
+msgstr "اشتراک 📅"
+
+msgid "donate_btn"
+msgstr "💸 حمایت مالی"
+
+msgid "promokod_btn"
+msgstr "🏷 کد تخفیف"
+
+msgid "help_btn"
+msgstr "📥 پشتیبانی"
+
+msgid "free_vpn_connect_btn"
+msgstr "🎁 VPN رایگان"
+
+msgid "vpn_connect_btn"
+msgstr "🌍 VPN"
+
+msgid "affiliate_btn"
+msgstr "👥 همکاری در فروش"
+
+msgid "bonus_btn"
+msgstr "دعوت 🎁"
+
+msgid "about_vpn_btn"
+msgstr "🗞 درباره VPN"
+
+msgid "not_button_mailing_btn"
+msgstr " بدون دکمه ❌"
+
+msgid "admin_panel_btn"
+msgstr "پنل مدیریت 😎"
+
+msgid "to_extend_btn"
+msgstr "🌐 تمدید"
+
+msgid "replenish_bnt"
+msgstr "شارژ 💵"
+
+msgid "general_menu_btn"
+msgstr "🖥 منوی اصلی"
+
+msgid "back_general_menu_btn"
+msgstr "منوی اصلی ↩️"
+
+msgid "back_subscription_menu_btn"
+msgstr "بازگشت ↩️"
+
+msgid "back_balance_menu_btn"
+msgstr "بازگشت ↩️"
+
+msgid "not_uses_server_btn"
+msgstr "استفاده نمی‌شود ❌"
+
+msgid "uses_server_btn"
+msgstr "در حال استفاده ✅"
+
+msgid "list_user_server_btn"
+msgstr "لیست کاربران 📄"
+
+msgid "pay_switch_server_btn"
+msgstr "💵 فعال کردن تغییر پولی"
+
+msgid "not_pay_switch_server_btn"
+msgstr "💢 غیرفعال کردن تغییر پولی"
+
+msgid "delete_key_server_btn"
+msgstr "🔥 بازنشانی کلیدها 🔥"
+
+msgid "admin_user_add_time_btn"
+msgstr "افزودن زمان 🕘"
+
+msgid "admin_user_edit_keys_btn"
+msgstr "کلیدهای کاربر 🔑"
+
+msgid "admin_user_message_client_btn"
+msgstr "پیام به مشتری 💬"
+
+msgid "admin_user_delete_time_btn"
+msgstr "بازنشانی زمان 💢"
+
+msgid "definitely_dropping_btn"
+msgstr "حتماً بازنشانی شود!"
+
+msgid "delete_static_user_btn"
+msgstr "حذف 💢"
+
+msgid "admin_user_mailing_all_btn"
+msgstr "به همه 📒"
+
+msgid "admin_user_mailing_sub_btn"
+msgstr "فقط دارای اشتراک 📗"
+
+msgid "admin_user_mailing_not_sub_btn"
+msgstr "فقط بدون اشتراک 📕"
+
+msgid "admin_user_mailing_update_btn"
+msgstr "⚙️ به‌روزرسانی مشتری ⚙️"
+
+msgid "promo_add_new_btn"
+msgstr "ایجاد جدید ➕"
+
+msgid "promo_show_all_btn"
+msgstr "نمایش همه کدهای تخفیف 📤"
+
+msgid "applications_show_all_btn"
+msgstr "نمایش همه درخواست‌ها 📙"
+
+msgid "applications_show_active_btn"
+msgstr "فقط نمایش فعال 📘"
+
+msgid "applications_success_btn"
+msgstr "پرداخت شده ✅"
+
+msgid "payments_yookassa_btn"
+msgstr "ЮᏦᴀssᴀ ⚡️"
+
+msgid "payments_yoomoney_btn"
+msgstr "🟣Yoomoney"
+
+msgid "payments_cryptomus_btn"
+msgstr "🎲Cryptomus"
+
+msgid "payments_lava_btn"
+msgstr "🌋Lava"
+
+msgid "payments_cyrptobot_btn"
+msgstr "Ꮯryᴩᴛᴏ Ᏼᴏᴛ 🏧"
+
+msgid "payments_stars_btn"
+msgstr "ᎢᴇlᴇᏚᴛᴀrs ✨️"
+
+msgid "payments_not_btn_1"
+msgstr "شارژ در دسترس نیست 😭"
+
+msgid "payments_not_btn_2"
+msgstr "لطفاً بعداً دوباره تلاش کنید"
+
+msgid "to_extend_month_btn"
+msgstr "{count_month} ماه 📅 - {price} ₽"
+
+msgid "to_extend_month_1_btn"
+msgstr "۱ ماه - {price}₽"
+
+msgid "to_extend_month_2_btn"
+msgstr "۳ ماه - {price}₽"
+
+msgid "to_extend_month_3_btn"
+msgstr "۶ ماه - {price}₽"
+
+msgid "to_extend_month_4_btn"
+msgstr "۱۲ ماه - {price}₽"
+
+msgid "instruction_payment_btn"
+msgstr "دستورالعمل پرداخت 🧾"
+
+msgid "user_pay_sub_btn"
+msgstr "پرداخت 💳"
+
+msgid "instruction_use_iphone_btn"
+msgstr "دستورالعمل آیفون"
+
+msgid "instruction_use_android_btn"
+msgstr "دستورالعمل اندروید"
+
+msgid "instruction_use_pc_btn"
+msgstr "دستورالعمل کامپیوتر"
+
+msgid "instruction_check_vpn_btn"
+msgstr "بررسی VPN"
+
+msgid "user_share_btn"
+msgstr "📣 اشتراک‌گذاری"
+
+msgid "withdraw_funds_btn"
+msgstr "💰برداشت وجه (حداقل {min_withdrawal_amount}₽)"
+
+msgid "enough_funds_withdraw_btn"
+msgstr "💰برداشت وجه (حداقل {min_withdrawal_amount}₽)"
+
+msgid "write_the_admin_btn"
+msgstr "نوشتن به مدیر 💬"
+
+msgid "not_work_btn"
+msgstr "VPN کار نمی‌کند ❌"
+
+msgid "wath_connect_btn"
+msgstr "نحوه اتصال ❓"
+
+msgid "write_the_promo_btn"
+msgstr "وارد کنید..."
+
+msgid "admin_user_send_reply_btn"
+msgstr "پاسخ 💬"
+
+msgid "admin_group_control_message"
+msgstr "مدیریت گروه 📲"
+
+msgid "admin_group_list_groups"
+msgstr "📋 لیست گروه‌ها:"
+
+msgid "admin_group_list_groups_none"
+msgstr "هیچ مشتری در گروه نیست"
+
+msgid "admin_group_list_groups_file"
+msgstr "فایل با کاربران گروه"
+
+msgid "admin_group_user_input_id"
+msgstr "شناسه‌های کاربر را ارسال کنید\nشناسه‌های کاربر باید با کاما , جدا شوند"
+
+msgid "admin_group_user_add_success"
+msgstr "✅ کاربران اضافه شدند:"
+
+msgid "admin_group_user_exclude_success"
+msgstr "☑️ کاربران حذف شدند:"
+
+msgid "admin_group_delete_success"
+msgstr "🔥🔥 گروه حذف شد 🔥🔥"
+
+msgid "admin_group_add_input_name"
+msgstr "نام گروه را ارسال کنید،\nنام‌ها نباید تکراری باشند"
+
+msgid "admin_group_add_success"
+msgstr "✅ گروه با موفقیت اضافه شد"
+
+msgid "admin_group_add_error"
+msgstr "خطا در افزودن گروه\nممکن است گروهی با همین نام داشته باشید"
+
+msgid "admin_locations_list"
+msgstr "مکان‌های شما:"
+
+msgid "locations_list_not_found"
+msgstr "شما هیچ مکانی ندارید ⚠️"
+
+msgid "location_input_name_text"
+msgstr "نامی برای مکان‌ها وارد کنید"
+
+msgid "location_input_id_text"
+msgstr "شناسه مکان را وارد کنید"
+
+msgid "location_create_text"
+msgstr "مکان‌ها ایجاد شد ✅"
+
+msgid "location_not_found_text"
+msgstr "مکان‌ها یافت نشد ⚠️"
+
+msgid "location_input_new_name_text"
+msgstr "نامی جدید برای مکان {location_name} وارد کنید"
+
+msgid "location_new_name_success_text"
+msgstr "مکان‌ها نام جدیدی دارد ✅"
+
+msgid "location_work_text"
+msgstr "مکان {location_name} اکنون استفاده می‌شود ✅"
+
+msgid "location_not_work_text"
+msgstr "مکان {location_name} دیگر استفاده نمی‌شود ⚠️"
+
+msgid "location_delete_text"
+msgstr "مکان {location_name} حذف شد 🔥"
+
+msgid "location_not_delete_text"
+msgstr "❌ خطا، ابتدا باید همه vds و پروتکل‌ها را حذف کنید"
+
+msgid "vds_list_text"
+msgstr "سرورهای شما در مکان {location_name}"
+
+msgid "ads_input_name_text"
+msgstr "نام سرور را بنویسید، ممکن است نام هاستینگ یا چیز دیگری باشد"
+
+msgid "vds_input_ip_text"
+msgstr "ip سرور را بنویسید"
+
+msgid "vds_input_ip_text_duplicate"
+msgstr "شما قبلاً سروری با این ip دارید!\nآدرس ip را دوباره بنویسید"
+
+msgid "vds_input_password_text"
+msgstr "رمز عبور سرور را بنویسید"
+
+msgid "vds_input_max_client_text"
+msgstr "حداکثر تعداد مشتریان برای این سرور را بنویسید.\nبه عنوان مثال، اگر سرور پهنای باند ۲۰۰ مگابیت بر ثانیه دارد، حدود ۱۲۰ نفر می‌توانند روی آن قرار بگیرند"
+
+msgid "vds_create_text"
+msgstr "سرور می‌تواند ایجاد شود ✅"
+
+msgid "vds_work_text"
+msgstr "سرور {vds_ip} اکنون در حال استفاده است ✅"
+
+msgid "vds_not_work_text"
+msgstr "سرور {vds_ip} دیگر در حال استفاده نیست ⚠️"
+
+msgid "vds_edit_name_success_text"
+msgstr "سرور نام جدیدی تنظیم کرده است ✅"
+
+msgid "vds_edit_ip_success_text"
+msgstr "سرور ip جدیدی نصب کرده است ✅"
+
+msgid "vds_edit_pass_success_text"
+msgstr "سرور رمز عبور جدیدی تنظیم کرده است ✅"
+
+msgid "vds_edit_limit_success_text"
+msgstr "سرور محدودیت جدیدی تنظیم کرده است ✅"
+
+msgid "vds_edit_del_success_text"
+msgstr "سرور {server_ip} با موفقیت حذف شد 🔥"
+
+msgid "vds_edit_not_del_success_text"
+msgstr "❌ خطا، ابتدا باید همه پروتکل‌ها را حذف کنید"
+
+msgid "protocol_list_text"
+msgstr "پروتکل‌های شما روی سرور {vds_ip}"
+
+#Admin Button
+
+msgid "admin_free_server_tn"
+msgstr "رایگان"
+
+msgid "admin_not_free_server_tn"
+msgstr "پولی"
+
+msgid "admin_back_admin_menu_btn"
+msgstr "بازگشت ⤵️"
+
+msgid "admin_back_users_menu_btn"
+msgstr "بازگشت ⤵️"
+
+msgid "admin_users_btn"
+msgstr "کاربران 👤"
+
+msgid "admin_promo_btn"
+msgstr "کدهای تخفیف 🏷"
+
+msgid "admin_servers_btn"
+msgstr "سرورها 🖥"
+
+msgid "admin_locations_btn"
+msgstr "مکان‌ها 🌍"
+
+msgid "admin_locations_add_btn"
+msgstr "افزودن ➕"
+
+msgid "admin_locations_edit_btn"
+msgstr "تغییر نام 🖋"
+
+msgid "admin_locations_del_btn"
+msgstr "حذف 🔥"
+
+msgid "admin_locations_work_btn"
+msgstr "روشن/خاموش مکان 💡"
+
+msgid "admin_locations_control_vds_btn"
+msgstr "مدیریت VDS 🕋"
+
+msgid "admin_reff_system_btn"
+msgstr "سیستم معرفی 🈶"
+
+msgid "admin_send_message_users_btn"
+msgstr "ارسال پیام 💬"
+
+msgid "admin_show_statistic_btn"
+msgstr "نمایش آمار 👥"
+
+msgid "admin_edit_user_btn"
+msgstr "ویرایش کاربران ✏️"
+
+msgid "admin_static_user_btn"
+msgstr "کاربران ثابت 📔"
+
+msgid "admin_static_add_user_btn"
+msgstr "افزودن کاربر ➕"
+
+msgid "admin_static_show_users_btn"
+msgstr "نمایش کاربران ثابت 🧾"
+
+msgid "admin_exit_btn"
+msgstr "خروج ❌"
+
+msgid "admin_statistic_show_all_users_btn"
+msgstr "همه کاربران 🗂"
+
+msgid "admin_statistic_show_sub_users_btn"
+msgstr "دارای اشتراک ✅"
+
+msgid "admin_statistic_show_payments_btn"
+msgstr "پرداخت‌ها 💵"
+
+msgid "admin_server_show_all_btn"
+msgstr "همه سرورها 📊"
+
+msgid "admin_server_add_btn"
+msgstr "افزودن سرور ➕"
+
+msgid "admin_server_delete_btn"
+msgstr "حذف پروتکل 🗑"
+
+msgid "admin_server_cancellation"
+msgstr "لغو ⛔️"
+
+msgid "admin_users_cancellation"
+msgstr "لغو ❌"
+
+msgid "admin_groups_btn"
+msgstr "گروه‌ها 👥"
+
+msgid "admin_groups_show_btn"
+msgstr "نمایش گروه‌ها 👁‍🗨"
+
+msgid "admin_groups_add_btn"
+msgstr "افزودن گروه ➕"
+
+msgid "admin_groups_client_show_btn"
+msgstr "مشتریان گروه 👨‍👩‍👧‍👦"
+
+msgid "admin_groups_client_add_btn"
+msgstr"افزودن ➗"
+
+msgid "admin_groups_client_exclude_btn"
+msgstr "حذف ➖"
+
+msgid "admin_groups_client_delete_btn"
+msgstr "حذف گروه 🔥"
+
+msgid "admin_vds_control_protocol_btn"
+msgstr "مدیریت پروتکل 🔌"
+
+msgid "admin_vds_work_btn"
+msgstr "روشن/خاموش مکان 💡"
+
+msgid "admin_vds_edit_name_btn"
+msgstr "نام جدید ✏️"
+
+msgid "admin_vds_edit_password_btn"
+msgstr "رمز عبور جدید ✏️"
+
+msgid "admin_vds_edit_ip_btn"
+msgstr "ip جدید ✏️"
+
+msgid "admin_vds_edit_limit_btn"
+msgstr "محدودیت جدید ✏️"
+
+msgid "admin_vds_del_btn"
+msgstr "حذف سرور 🔥"
+
+msgid "admin_vds_add_protocol_btn"
+msgstr "افزودن پروتکل ✳️"
