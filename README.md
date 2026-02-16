@@ -1,4 +1,6 @@
 # EXTRA VPN Bot for Telegram
+[ فارسی](https://github.com/mohammadham/EXTRA_VPN_BOT/blob/master/README_FA.md)
+      [Russian ](https://github.com/mohammadham/EXTRA_VPN_BOT/blob/master/README_RU.md)
 ## **Installation and Configuration Guide** ##
 
 ## Rent a Server
@@ -21,9 +23,9 @@ https://justhost.ru/ - 800₽
 
 After renting, you will be given the server IP and password
 
-Use any program to connect via SSH, I recommend **MobaXterm** (https://mobaxterm.mobatek.net/download.html)
+Use any program to connect via SSH, I recommend **[MobaXterm](https://mobaxterm.mobatek.net/download.html)**
 
-If you have Linux or Mac, then use **WindTerm** (https://github.com/kingToolbox/WindTerm/releases/tag/2.6.0)
+If you have Linux or Mac, then use **[WindTerm](https://github.com/kingToolbox/WindTerm/releases/tag/2.6.0)**
 Scroll to the very bottom and download the program for your platform
 
 **After installing (WindTerm):**
@@ -331,4 +333,7 @@ If you are connecting a server that previously had clients, you need to delete t
 9. Enter the value from .env **POSTGRES_USER** in the "Username" field
 10. Enter the value from .env **POSTGRES_PASSWORD** in the "Password" field
 
-# Done! The bot is installed, VPN is added, now you can use the bot
+## Done! The bot is installed, VPN is added, now you can use the bot
+# Fork 🍴 to create yours 
+# Star this Repo if you Liked it ⭐⭐⭐
+ Happy Coding 😉 
